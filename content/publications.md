@@ -6,6 +6,10 @@ slug: research
 
 # Publications & Preprints 
 
+(2026) [**Alignment and Convergence Analyses of Gradient Flow in Two-Layer Convolutional Neural Networks**](https://arxiv.org/abs/2612.02304).<br>
+Wang Xiang and Saptarshi Chakraborty <br>
+[<i class="ai ai-arxiv"></i> arXiv](https://arxiv.org/abs/2612.02304)
+
 (2026) [**Generalization Bounds for Flow-matching Generative Models for Intrinsically Low-dimensional Data**](https://arxiv.org/abs/2610.02663).<br>
 Saptarshi Chakraborty, Quentin Berthet and Peter Bartlett. <br>
 [<i class="ai ai-arxiv"></i> arXiv](https://arxiv.org/abs/2610.02663)
