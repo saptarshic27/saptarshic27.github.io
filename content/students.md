@@ -10,7 +10,7 @@ hide_title: true
 
 # Current Master's students
 
-[Wang Xiang](https://prod.lsa.umich.edu/stats/people/masters-students-of-applied-statistics/swanx.html), 2025-present.
+[Wang Xiang](https://prod.lsa.umich.edu/stats/people/masters-students-of-applied-statistics/swanx.html), 2026-present.
 
 
 <!-- Add a style tag with CSS to control the layout -->
