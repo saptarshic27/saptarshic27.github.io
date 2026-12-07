@@ -8,7 +8,9 @@ hide_title: true
 [Dongsun Yoon](https://lsa.umich.edu/stats/people/phd-students/dsyoon.html), 2025-present.<br>
 [Jiaxun (Jason) Li](https://lsa.umich.edu/stats/people/phd-students/jasonli.html), 2025 - present. Co-supervised with [Prof. Ambuj Tewari](https://www.ambujtewari.com/). <br>
 
+# Current Master's students
 
+[Wang Xiang](https://prod.lsa.umich.edu/stats/people/masters-students-of-applied-statistics/swanx.html), 2025-present.
 
 
 <!-- Add a style tag with CSS to control the layout -->
