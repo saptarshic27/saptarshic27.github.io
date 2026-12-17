@@ -7,16 +7,16 @@ slug: research
 # Publications & Preprints 
 
 (2026) [**Alignment and Convergence Analyses of Gradient Flow in Two-Layer Convolutional Neural Networks**](https://arxiv.org/abs/2612.02304).<br>
-Wang Xiang and Saptarshi Chakraborty <br>
+Wang Xiang and Saptarshi Chakraborty. International Conference on Learning Representations (ICLR). Accepted. <br>
 [<i class="ai ai-arxiv"></i> arXiv](https://arxiv.org/abs/2612.02304)
+
+(2026) [**Uniform Discrete Diffusion Models are Minimax Optimal for Estimating Distributions with Small Effective Support Size**](https://arxiv.org/abs/2610.07655). <br>
+Dongsun Yoon and Saptarshi Chakraborty. International Conference on Learning Representations (ICLR). Accepted. <br>
+[<i class="ai ai-arxiv"></i> arXiv](https://arxiv.org/abs/2610.07655)
 
 (2026) [**Generalization Bounds for Flow-matching Generative Models for Intrinsically Low-dimensional Data**](https://arxiv.org/abs/2610.02663).<br>
 Saptarshi Chakraborty, Quentin Berthet and Peter Bartlett. <br>
 [<i class="ai ai-arxiv"></i> arXiv](https://arxiv.org/abs/2610.02663)
-
-(2026) [**Uniform Discrete Diffusion Models are Minimax Optimal for Estimating Distributions with Small Effective Support Size**](https://arxiv.org/abs/2610.07655). <br>
-Dongsun Yoon and Saptarshi Chakraborty. <br>
-[<i class="ai ai-arxiv"></i> arXiv](https://arxiv.org/abs/2610.07655)
 
 (2026) [**Robust Detection of LLM-Generated Text under Contamination**](https://arxiv.org/abs/2609.29935). <br>
 Jiaxun Li, Saptarshi Chakraborty, Ambuj Tewari. <br>
