@@ -4,11 +4,12 @@ hide_title: true
 ---
 # Teaching 
 
-This semester (Fall, 2026) I'm teaching [STATS 426: Introduction to Theoretical Statistics](https://saptarshic27.github.io/stats426f26/)
+This semester (Winter, 2027), I'm teaching teachiung a PhD -level special topics course: STATS 711: Statistical Learning Theory.
 
 **Past Courses:**
+[STATS 426: Introduction to Theoretical Statistics](https://saptarshic27.github.io/stats426f26/) - *Fall, 2026*.
 
-[STATS 426 002: Introduction to Theoretical Statistics](https://saptarshic27.github.io/stats426w26/) - *Winter, 2025*.
+[STATS 426 002: Introduction to Theoretical Statistics](https://saptarshic27.github.io/stats426w26/) - *Winter, 2026*.
 
 [STATS 426 002: Introduction to Theoretical Statistics](https://saptarshic27.github.io/stats426/) - *Fall, 2025*.
 
