@@ -14,7 +14,7 @@ hide_title: true
 
 #  Current Undergraduate Students
 
-Yuze Xu
+Yuze Xu, 2026-present.
 
 <!-- Add a style tag with CSS to control the layout -->
 <style>
