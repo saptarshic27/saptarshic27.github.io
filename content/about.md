@@ -14,7 +14,7 @@ Tenure-track Assistant Professor of Statistics
 
 # Education
 
-(2020 - Present) [**University of California, Berkeley**](https://statistics.berkeley.edu/)<br>
+(2020 - 2025) [**University of California, Berkeley**](https://statistics.berkeley.edu/)<br>
 Ph.D. in Statistics<br>
 Advisor: [Prof. Peter Bartlett](https://www.stat.berkeley.edu/~bartlett/)<br>
 Dissertation: [On the Statistical Properties of Deep Learners for Intrinsically Low Dimensional Data](https://escholarship.org/uc/item/3gs9p3x1)<br>
