@@ -12,8 +12,9 @@ hide_title: true
 (2020 - Present) [**University of California, Berkeley**](https://statistics.berkeley.edu/)\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Ph.D. in Statistics\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Advisor: [Prof. Peter Bartlett](https://www.stat.berkeley.edu/~bartlett/)\
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; *Erich L. Lehmann citation* for outstanding Ph.D. dissertation in theoretical statistics
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Two-sigma Ph.D. fellowship (2023-2024). 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Dissertation: [On the Statistical Properties of Deep Learners for Intrinsically Low Dimensional Data](https://escholarship.org/uc/item/3gs9p3x1)\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; *Erich L. Lehmann citation* for outstanding Ph.D. dissertation in theoretical statistics\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Two-sigma Ph.D. fellowship (2023-2024). \
 <br>
 (2018-2020) [**Indian Statistical Institute, Kolkata, India**](https://www.isical.ac.in/).\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Master of Statistics (M.Stat)\
