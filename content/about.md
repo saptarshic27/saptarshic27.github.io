@@ -1,25 +1,25 @@
 ---
 layout: about
-title: "About me"
+title: "Education"
 math: true
 hide_title: true
 ---
-
-  I'm Saptarshi, a Ph.D. candidate in [Statistics at UC Berkeley](https://statistics.berkeley.edu/), advised by [Prof. Peter Bartlett](https://www.stat.berkeley.edu/~bartlett/). Before joining here, I completed both my Bachelor of Statistics and Master of Statistics at the [Indian Statistical Institute, Kolkata](https://www.isical.ac.in/).
-  
- Equipped with a strong mathematical foundation I'm interested to explore the depths of statistical learning, especially deep learning and its real-world applications. My current research is primarily focused on exploring and understanding why deep learners work from a statistical viewpoint. My doctoral research explores the behavior of different deep learners, especially, generative models under the so-called "manifold hypothesis". If you'd like to know more, check out my current works on [GAN](https://arxiv.org/abs/2401.15801), [WAE](https://openreview.net/pdf?id=WjRPZsfeBO), [federated](https://saptarshic27.github.io/Federated_Learning.pdf) and [general supervised learners](https://saptarshic27.github.io/Exponential_Family.pdf).
- 
-In my free time I enjoy hiking, reading novels and cooking exotic dishes. 
-
+# Employment
+(2025 - Present) [**University of Michigan**](https://lsa.umich.edu/stats)\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  Tenure-track Assistant Professor of Statistics\
+<br>
 # Education
 (2020 - Present) [**University of California, Berkeley**](https://statistics.berkeley.edu/)\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Ph.D. in Statistics\
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Advisor: [Prof. Peter Bartlett](https://www.stat.berkeley.edu/~bartlett/)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Advisor: [Prof. Peter Bartlett](https://www.stat.berkeley.edu/~bartlett/)\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; *Erich L. Lehmann citation* for outstanding Ph.D. dissertation in theoretical statistics
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Two-sigma Ph.D. fellowship (2023-2024). 
 <br>
 (2018-2020) [**Indian Statistical Institute, Kolkata, India**](https://www.isical.ac.in/).\
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Master of Statistics (M.Stat), *first division with distinction*\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Master of Statistics (M.Stat)\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; *first division with distinction*\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Specialization: Computational Statistics and Applied Statistics.\
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Advisor: [Prof. Swagatam Das](https://www.isical.ac.in/~swagatam.das/)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Thesis Advisor: [Prof. Swagatam Das](https://www.isical.ac.in/~swagatam.das/)
 <br>
 (2015-2018) [**Indian Statistical Institute, Kolkata, India**](https://www.isical.ac.in/).\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Bachelor of Statistics, Honours (B.Stat, Hons.), *first division with distinction*
