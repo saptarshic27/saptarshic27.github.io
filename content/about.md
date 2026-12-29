@@ -19,11 +19,10 @@ hide_title: true
 (2018-2020) [**Indian Statistical Institute, Kolkata, India**](https://www.isical.ac.in/).\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Master of Statistics (M.Stat)\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; *first division with distinction*\
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Specialization: Computational Statistics and Applied Statistics.\
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Thesis Advisor: [Prof. Swagatam Das](https://www.isical.ac.in/~swagatam.das/)
 <br>
 (2015-2018) [**Indian Statistical Institute, Kolkata, India**](https://www.isical.ac.in/).\
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Bachelor of Statistics, Honours (B.Stat, Hons.), *first division with distinction*
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Bachelor of Statistics, Honours (B.Stat, Hons.)\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; *first division with distinction*
 
   <!-- Add a style tag with CSS to control the layout -->
 <style>
