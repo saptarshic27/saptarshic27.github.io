@@ -5,8 +5,8 @@ hide_title: true
 # Current PhD Students
 
 [Ishan Paul](https://lsa.umich.edu/stats/people/phd-students/ishanpl.html), 2025-present.<br>
-[Dongsun Yoon](https://lsa.umich.edu/stats/people/phd-students/dsyoon.html), 2025-present.<br>
-[Jiaxun (Jason) Li](https://lsa.umich.edu/stats/people/phd-students/jasonli.html), 2025 - present. Co-supervised with [Prof. Ambuj Tewari](https://www.ambujtewari.com/). <br>
+[Dongsun Yoon](https://dsyoonstat.github.io/), 2025-present.<br>
+[Jiaxun (Jason) Li](https://jiaxun-li.github.io/), 2025 - present. Co-supervised with [Prof. Ambuj Tewari](https://www.ambujtewari.com/). <br>
 
 # Current Master's Students
 
