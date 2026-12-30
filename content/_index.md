@@ -35,7 +35,7 @@ I am Saptarshi Chakraborty (সপ্তর্ষি চক্রবর্তী
       Dongsun Yoon and I establish
       <a href="https://arxiv.org/abs/2610.07655">
       minimax optimality of uniform discrete diffusion</a>
-      for distributions with small effective support.
+      for distributions with small effective support.  <span style="color: #701C2C;">To appear in ICLR 2027.</span>
     </span>
   </p>
 
