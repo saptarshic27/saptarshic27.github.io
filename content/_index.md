@@ -42,7 +42,7 @@ I am Saptarshi Chakraborty (সপ্তর্ষি চক্রবর্তী
   <p>
     <time datetime="2026-09-01">Sep 2026</time>
     <span>
-      Dongsun Yoon wins the outstanding first year Ph.D. student award. 
+      Dongsun Yoon wins the outstanding first year Ph.D. student award in Statistics. 
     </span>
   </p>
   
