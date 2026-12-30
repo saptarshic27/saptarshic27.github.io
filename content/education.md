@@ -1,5 +1,5 @@
 ---
-layout: about
+layout: education
 title: "Education"
 math: true
 hide_title: true
