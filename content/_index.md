@@ -45,6 +45,9 @@ I am Saptarshi Chakraborty (সপ্তর্ষি চক্রবর্তী
       Dongsun Yoon wins the outstanding first year Ph.D. student award. 
     </span>
   </p>
+  
+<details>
+    <summary>Earlier news</summary>
 
   <p>
     <time datetime="2026-10-02">Oct 2026</time>
@@ -55,9 +58,6 @@ I am Saptarshi Chakraborty (সপ্তর্ষি চক্রবর্তী
       on intrinsically low-dimensional data.
     </span>
   </p>
-
-  <details>
-    <summary>Earlier news</summary>
 
     <p>
       <time datetime="2026-09-24">Sep 2026</time>
