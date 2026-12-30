@@ -6,11 +6,11 @@ slug: research
 
 # Publications & Preprints 
 
-(2026) [**Alignment and Convergence Analyses of Gradient Flow in Two-Layer Convolutional Neural Networks**](https://arxiv.org/abs/2612.02304).<br>
+(2027) [**Alignment and Convergence Analyses of Gradient Flow in Two-Layer Convolutional Neural Networks**](https://arxiv.org/abs/2612.02304).<br>
 Wang Xiang and Saptarshi Chakraborty. *International Conference on Learning Representations (ICLR)*. Accepted. <br>
 [<i class="ai ai-arxiv"></i> arXiv](https://arxiv.org/abs/2612.02304)
 
-(2026) [**Uniform Discrete Diffusion Models are Minimax Optimal for Estimating Distributions with Small Effective Support Size**](https://arxiv.org/abs/2610.07655). <br>
+(2027) [**Uniform Discrete Diffusion Models are Minimax Optimal for Estimating Distributions with Small Effective Support Size**](https://arxiv.org/abs/2610.07655). <br>
 Dongsun Yoon and Saptarshi Chakraborty. *International Conference on Learning Representations (ICLR)*. Accepted. <br>
 [<i class="ai ai-arxiv"></i> arXiv](https://arxiv.org/abs/2610.07655)
 
