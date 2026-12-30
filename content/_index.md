@@ -45,7 +45,7 @@ I am Saptarshi Chakraborty (সপ্তর্ষি চক্রবর্তী
       Dongsun Yoon wins the outstanding first year Ph.D. student award in Statistics. 
     </span>
   </p>
-  
+<!--  
 <details>
     <summary>Earlier news</summary>
 
@@ -67,7 +67,7 @@ I am Saptarshi Chakraborty (সপ্তর্ষি চক্রবর্তী
         robust detection of LLM-generated text under contamination</a>.
       </span>
     </p>
-
+-->
   </details>
 </section>
 
