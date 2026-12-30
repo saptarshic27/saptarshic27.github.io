@@ -25,7 +25,7 @@ I am Saptarshi Chakraborty (সপ্তর্ষি চক্রবর্তী
     <span>
       Wang Xiang and I study
       <a href="https://arxiv.org/abs/2612.02304">
-      how gradient flow learns in two-layer convolutional networks</a>.  <span style="color: #701C2C;">To appear in ICLR 2027.</span>
+      how gradient flow learns in two-layer convolutional networks</a>.  <span style="color: #701C2C; font-weight: bold">To appear in ICLR 2027.</span>
     </span>
   </p>
 
@@ -35,7 +35,14 @@ I am Saptarshi Chakraborty (সপ্তর্ষি চক্রবর্তী
       Dongsun Yoon and I establish
       <a href="https://arxiv.org/abs/2610.07655">
       minimax optimality of uniform discrete diffusion</a>
-      for distributions with small effective support.  <span style="color: #701C2C;">To appear in ICLR 2027.</span>
+      for distributions with small effective support.  <span style="color: #701C2C; font-weight: bold">To appear in ICLR 2027.</span>
+    </span>
+  </p>
+
+  <p>
+    <time datetime="2026-09-01">Sep 2026</time>
+    <span>
+      Dongsun Yoon wins the outstanding first year Ph.D. student award. 
     </span>
   </p>
 
