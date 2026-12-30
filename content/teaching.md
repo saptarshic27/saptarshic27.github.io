@@ -6,7 +6,7 @@ hide_title: true
 
 This semester (Winter, 2027), I'm teaching teachiung a PhD -level special topics course: [**STATS 711**: Statistical Learning Theory](https://umich.instructure.com/courses/912523).
 
-**Past Courses:**
+**Past Courses:** <br>
 [**STATS 426**: Introduction to Theoretical Statistics](https://saptarshic27.github.io/stats426f26/) - *Fall, 2026*. <br>
 [**STATS 426 002**: Introduction to Theoretical Statistics](https://saptarshic27.github.io/stats426w26/) - *Winter, 2026*. <br>
 [**STATS 426 002**: Introduction to Theoretical Statistics](https://saptarshic27.github.io/stats426/) - *Fall, 2025*.
