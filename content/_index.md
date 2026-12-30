@@ -27,6 +27,7 @@ I am Saptarshi Chakraborty (সপ্তর্ষি চক্রবর্তী
       <a href="https://arxiv.org/abs/2612.02304">
       how gradient flow learns in two-layer convolutional networks</a>.
     </span>
+    <span style="color: #701C2C;">To appear in ICLR 2027.</span>
   </p>
 
   <p>
