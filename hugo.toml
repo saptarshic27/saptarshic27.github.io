@@ -15,7 +15,7 @@ enableRobotsTXT = true
     url  = "/"
     weight = 1
 [[menu.main]]
-    name = "Education"
+    name = "CV"
     url  = "/education"
     weight = 2
 [[menu.main]]
